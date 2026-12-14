@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription | GG HUB</title>
+    <meta name="description" content="GG HUB, plateforme communautaire gaming de démonstration.">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <!-- Barre de navigation -->
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a class="logo" href="index.html">GG<span>HUB</span></a>
+        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li>
+            <a href="index.html">Accueil</a>
+          </li>
+          <li>
+            <a href="catalogue.html">Catalogue</a>
+          </li>
+          <li>
+            <a href="classement.html">Classement</a>
+          </li>
+          <li>
+            <a href="profil.html">Profil</a>
+          </li>
+          <li>
+            <a href="parametres.html">Paramètres</a>
+          </li>
+          <li>
+            <a href="connexion.html">Connexion</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main class="container">
+      <div class="form-card">
+        <span class="eyebrow">REJOINS LA COMMUNAUTÉ</span>
+        <h1>Créer mon profil</h1>
+        <p class="muted">Renseigne quelques informations fictives pour la démonstration.</p>
+        <form action="profil.html">
+          <div class="form-group">
+            <label for="pseudo">Pseudo</label>
+            <input class="field" id="pseudo" name="pseudo" type="text" placeholder="Ex. ShadowFox" required minlength="3" maxlength="20">
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail (fictif)</label>
+            <input class="field" id="email" name="email" type="email" placeholder="joueur@exemple.fr" required>
+          </div>
+          <div class="form-group">
+            <label for="platform">Plateforme favorite</label>
+            <select class="field" id="platform" name="platform" required>
+              <option value="">Choisir...</option>
+              <option>PC</option>
+              <option>PS5</option>
+              <option>Xbox</option>
+              <option>Nintendo</option>
+            </select>
+          </div>
+          <p class="notice form-note">Ne saisis pas de vraie information personnelle : les formulaires sont une démonstration Front-End et aucune inscription n'est enregistrée.</p>
+          <button class="btn btn-primary" type="submit">Créer mon profil</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <div class="container">
+        <p><strong>GG HUB</strong> — Your gaming world. One place.</p>
+        <p>Projet BTS SIO SLAM · Démonstration 100 % Front-End · Données fictives</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

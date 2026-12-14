@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion | GG HUB</title>
+    <meta name="description" content="GG HUB, plateforme communautaire gaming de démonstration.">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <!-- Barre de navigation -->
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a class="logo" href="index.html">GG<span>HUB</span></a>
+        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li>
+            <a href="index.html">Accueil</a>
+          </li>
+          <li>
+            <a href="catalogue.html">Catalogue</a>
+          </li>
+          <li>
+            <a href="classement.html">Classement</a>
+          </li>
+          <li>
+            <a href="profil.html">Profil</a>
+          </li>
+          <li>
+            <a href="parametres.html">Paramètres</a>
+          </li>
+          <li>
+            <a href="connexion.html">Connexion</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main class="container">
+      <div class="form-card">
+        <span class="eyebrow">BON RETOUR</span>
+        <h1>Connexion</h1>
+        <p class="muted">Connecte-toi à ton espace de démonstration GG HUB.</p>
+        <form action="profil.html">
+          <div class="form-group">
+            <label for="pseudo">Pseudo ou adresse e-mail</label>
+            <input class="field" id="pseudo" name="pseudo" type="text" placeholder="ShadowFox" required minlength="3">
+          </div>
+          <p class="notice form-note">Version 100 % Front-End : ce formulaire est une maquette. Il ne vérifie pas de véritable compte.</p>
+          <button class="btn btn-primary" type="submit">Accéder au profil →</button>
+        </form>
+        <p class="form-note">Pas encore de profil ? <a href="inscription.html" style="color:#c4b5fd">Créer un compte</a>.</p>
+      </div>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <div class="container">
+        <p><strong>GG HUB</strong> — Your gaming world. One place.</p>
+        <p>Projet BTS SIO SLAM · Démonstration 100 % Front-End · Données fictives</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

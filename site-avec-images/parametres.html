@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paramètres | GG HUB</title>
+    <meta name="description" content="GG HUB, plateforme communautaire gaming de démonstration.">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <!-- Barre de navigation -->
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a class="logo" href="index.html">GG<span>HUB</span></a>
+        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li>
+            <a href="index.html">Accueil</a>
+          </li>
+          <li>
+            <a href="catalogue.html">Catalogue</a>
+          </li>
+          <li>
+            <a href="classement.html">Classement</a>
+          </li>
+          <li>
+            <a href="profil.html">Profil</a>
+          </li>
+          <li>
+            <a href="parametres.html" aria-current="page">Paramètres</a>
+          </li>
+          <li>
+            <a href="connexion.html">Connexion</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main class="container">
+      <h1 class="page-title">Paramètres</h1>
+
+      <p class="lead" style="margin:0 0 28px">Personnalise ton expérience GG HUB.</p>
+
+      <div class="panel" style="max-width:700px">
+        <h2>🎨 Apparence</h2>
+        <p class="muted">Tu peux basculer entre le thème sombre et le thème clair.</p>
+        <button class="btn btn-primary" type="button" data-theme-toggle>Changer de thème</button>
+      </div>
+
+      <div class="panel" style="max-width:700px;margin-top:18px">
+        <h2>🔒 Vie privée et données</h2>
+        <p class="muted">GG HUB est une maquette 100 % Front-End. Le catalogue et les profils présentés utilisent des données fictives. Les favoris sont enregistrés localement dans le navigateur. Aucune authentification réelle ni donnée sensible n'est gérée.</p>
+        <h3>Bonnes pratiques présentées</h3>
+        <ul>
+          <li>Minimisation des données et transparence.</li>
+          <li>Ne jamais demander ou stocker de vrai mot de passe dans cette démo.</li>
+          <li>Éviter l'injection de contenu HTML non fiable.</li>
+          <li>Utiliser HTTPS lors de l'hébergement.</li>
+          <li>Prévoir une politique CSP adaptée en production.</li>
+        </ul>
+      </div>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <div class="container">
+        <p><strong>GG HUB</strong> — Your gaming world. One place.</p>
+        <p>Projet BTS SIO SLAM · Démonstration 100 % Front-End · Données fictives</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
