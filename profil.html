@@ -72,6 +72,14 @@
             <ul id="favorite-games" aria-live="polite">
               <li class="muted">Chargement des favoris...</li>
             </ul>
+            <form id="manual-favorite-form">
+              <div class="form-group">
+                <label for="manual-favorite-name">Ajouter un jeu manuellement</label>
+                <input class="field" id="manual-favorite-name" type="text" maxlength="80" placeholder="Nom du jeu" required>
+              </div>
+              <button class="btn btn-primary btn-small" type="submit">Ajouter aux favoris</button>
+              <p class="muted" id="manual-favorite-message" aria-live="polite"></p>
+            </form>
           </section>
 
           <section class="panel" style="margin-top:18px">
