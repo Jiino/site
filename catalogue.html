@@ -49,26 +49,26 @@
           <option value="all">Tous les genres</option>
           <option>FPS</option>
           <option>RPG</option>
-          <option>Course</option>
           <option>Aventure</option>
-          <option>Stratégie</option>
+          <option>Horreur</option>
+          <option>Tower Defense</option>
           <option>Combat</option>
-          <option>Sport</option>
+          <option>Battlegrounds</option>
           <option>Plateforme</option>
         </select>
       </div>
 
-      <p class="muted" id="result-count">14 jeu(x) affiché(s)</p>
+      <p class="muted" id="result-count">23 jeu(x) affiché(s)</p>
 
       <div class="grid">
         <!-- Carte : Adopt Me! -->
         <article class="card" data-game-card data-name="adopt me!" data-genre="Aventure">
-          <div class="game-cover cover-pink">🐾</div>
+          <div class="game-cover cover-pink"><img src="images/adopt-me.png" alt="Adopt Me!" onerror="this.replaceWith('🐾')"></div>
           <div class="card-body">
             <span class="tag">Aventure</span>
             <h3><a href="adopt-me.html">Adopt Me!</a></h3>
-            <div class="rating">★ 4,8 / 5</div>
-            <p class="muted">25 400 joueurs · Roblox · PC · Mobile · Console</p>
+            <div class="rating">★ 4,1 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <a class="btn btn-primary btn-small" href="adopt-me.html">Découvrir</a>
               <button class="btn btn-outline btn-small" type="button" data-favorite="adopt-me">♡ Favori</button>
@@ -76,28 +76,14 @@
           </div>
         </article>
 
-        <!-- Carte : Brookhaven RP -->
-        <article class="card" data-game-card data-name="brookhaven rp" data-genre="RPG">
-          <div class="game-cover cover-green">🏠</div>
-          <div class="card-body">
-            <span class="tag">RPG</span>
-            <h3>Brookhaven RP</h3>
-            <div class="rating">★ 4,7 / 5</div>
-            <p class="muted">31 200 joueurs · Roblox · PC · Mobile · Console</p>
-            <div class="card-actions">
-              <button class="btn btn-outline btn-small" type="button" data-favorite="brookhaven-rp">♡ Favori</button>
-            </div>
-          </div>
-        </article>
-
         <!-- Carte : Blox Fruits -->
         <article class="card" data-game-card data-name="blox fruits" data-genre="Combat">
-          <div class="game-cover cover-cyan">🍎</div>
+          <div class="game-cover cover-cyan"><img src="images/blox-fruits.png" alt="Blox Fruits" onerror="this.replaceWith('🍎')"></div>
           <div class="card-body">
             <span class="tag">Combat</span>
             <h3><a href="blox-fruits.html">Blox Fruits</a></h3>
-            <div class="rating">★ 4,6 / 5</div>
-            <p class="muted">19 800 joueurs · Roblox · PC · Mobile · Console</p>
+            <div class="rating">★ 4,1 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <a class="btn btn-primary btn-small" href="blox-fruits.html">Découvrir</a>
               <button class="btn btn-outline btn-small" type="button" data-favorite="blox-fruits">♡ Favori</button>
@@ -107,12 +93,12 @@
 
         <!-- Carte : Tower of Hell -->
         <article class="card" data-game-card data-name="tower of hell" data-genre="Plateforme">
-          <div class="game-cover cover-orange">🗼</div>
+          <div class="game-cover cover-orange"><img src="images/tower-of-hell.png" alt="Tower of Hell" onerror="this.replaceWith('🗼')"></div>
           <div class="card-body">
             <span class="tag">Plateforme</span>
             <h3>Tower of Hell</h3>
             <div class="rating">★ 4,2 / 5</div>
-            <p class="muted">7 650 joueurs · Roblox · PC · Mobile · Console</p>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <button class="btn btn-outline btn-small" type="button" data-favorite="tower-of-hell">♡ Favori</button>
             </div>
@@ -120,13 +106,13 @@
         </article>
 
         <!-- Carte : Doors -->
-        <article class="card" data-game-card data-name="doors" data-genre="Aventure">
-          <div class="game-cover">🚪</div>
+        <article class="card" data-game-card data-name="doors" data-genre="Horreur">
+          <div class="game-cover"><img src="images/doors.png" alt="Doors" onerror="this.replaceWith('🚪')"></div>
           <div class="card-body">
-            <span class="tag">Aventure</span>
+            <span class="tag">Horreur</span>
             <h3><a href="doors.html">Doors</a></h3>
             <div class="rating">★ 4,7 / 5</div>
-            <p class="muted">13 900 joueurs · Roblox · PC · Mobile · Console</p>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <a class="btn btn-primary btn-small" href="doors.html">Découvrir</a>
               <button class="btn btn-outline btn-small" type="button" data-favorite="doors">♡ Favori</button>
@@ -134,28 +120,98 @@
           </div>
         </article>
 
+        <!-- Carte : Forgotten Memories -->
+        <article class="card" data-game-card data-name="forgotten memories" data-alias="fm" data-genre="Horreur">
+          <div class="game-cover cover-cyan"><img src="images/fm.jpg" alt="Forgotten Memories" onerror="this.replaceWith('👻')"></div>
+          <div class="card-body">
+            <span class="tag">Horreur</span>
+            <h3>Forgotten Memories</h3>
+            <div class="rating">★ 4,7 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="forgotten-memories">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte : The Mimic -->
+        <article class="card" data-game-card data-name="the mimic" data-alias="tm" data-genre="Horreur">
+          <div class="game-cover cover-orange"><img src="images/the_mimic.jpg" alt="The Mimic" onerror="this.replaceWith('👹')"></div>
+          <div class="card-body">
+            <span class="tag">Horreur</span>
+            <h3>The Mimic</h3>
+            <div class="rating">★ 4,5 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="the-mimic">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
         <!-- Carte : Murder Mystery 2 -->
-        <article class="card" data-game-card data-name="murder mystery 2" data-genre="Combat">
-          <div class="game-cover cover-pink">🔪</div>
+        <article class="card" data-game-card data-name="murder mystery 2" data-alias="mm2" data-genre="Combat">
+          <div class="game-cover cover-pink"><img src="images/murder-mystery-2.png" alt="Murder Mystery 2" onerror="this.replaceWith('🔪')"></div>
           <div class="card-body">
             <span class="tag">Combat</span>
             <h3>Murder Mystery 2</h3>
             <div class="rating">★ 4,4 / 5</div>
-            <p class="muted">10 300 joueurs · Roblox · PC · Mobile · Console</p>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <button class="btn btn-outline btn-small" type="button" data-favorite="murder-mystery-2">♡ Favori</button>
             </div>
           </div>
         </article>
 
+        <!-- Carte : The Strongest Battlegrounds -->
+        <article class="card" data-game-card data-name="the strongest battlegrounds" data-alias="tsb" data-genre="Battlegrounds">
+          <div class="game-cover cover-orange"><img src="images/tsb.jpg" alt="The Strongest Battlegrounds" onerror="this.replaceWith('🥊')"></div>
+          <div class="card-body">
+            <span class="tag">Battlegrounds</span>
+            <h3>The Strongest Battlegrounds</h3>
+            <div class="rating">★ 4,3 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="the-strongest-battlegrounds">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte : Chaos Battlegrounds -->
+        <article class="card" data-game-card data-name="chaos battlegrounds" data-alias="cb" data-genre="Battlegrounds">
+          <div class="game-cover cover-cyan"><img src="images/cb.jpg" alt="Chaos Battlegrounds" onerror="this.replaceWith('💥')"></div>
+          <div class="card-body">
+            <span class="tag">Battlegrounds</span>
+            <h3>Chaos Battlegrounds</h3>
+            <div class="rating">★ 4,0 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="chaos-battlegrounds">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte : Soulbound -->
+        <article class="card" data-game-card data-name="soulbound" data-genre="Battlegrounds">
+          <div class="game-cover cover-pink"><img src="images/soulbound.jpg" alt="Soulbound" onerror="this.replaceWith('⚔️')"></div>
+          <div class="card-body">
+            <span class="tag">Battlegrounds</span>
+            <h3>Soulbound</h3>
+            <div class="rating">★ 4,4 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="soulbound">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
         <!-- Carte : Arsenal -->
         <article class="card" data-game-card data-name="arsenal" data-genre="FPS">
-          <div class="game-cover">🔫</div>
+          <div class="game-cover"><img src="images/arsenal.png" alt="Arsenal" onerror="this.replaceWith('🔫')"></div>
           <div class="card-body">
             <span class="tag">FPS</span>
             <h3>Arsenal</h3>
             <div class="rating">★ 4,5 / 5</div>
-            <p class="muted">9 400 joueurs · Roblox · PC · Mobile · Console</p>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <button class="btn btn-outline btn-small" type="button" data-favorite="arsenal">♡ Favori</button>
             </div>
@@ -164,12 +220,12 @@
 
         <!-- Carte : Rivals -->
         <article class="card" data-game-card data-name="rivals" data-genre="FPS">
-          <div class="game-cover cover-cyan">🎯</div>
+          <div class="game-cover cover-cyan"><img src="images/rivals.png" alt="Rivals" onerror="this.replaceWith('🎯')"></div>
           <div class="card-body">
             <span class="tag">FPS</span>
             <h3>Rivals</h3>
             <div class="rating">★ 4,6 / 5</div>
-            <p class="muted">12 100 joueurs · Roblox · PC · Mobile · Console</p>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <button class="btn btn-outline btn-small" type="button" data-favorite="rivals">♡ Favori</button>
             </div>
@@ -177,27 +233,69 @@
         </article>
 
         <!-- Carte : Tower Defense Simulator -->
-        <article class="card" data-game-card data-name="tower defense simulator" data-genre="Stratégie">
-          <div class="game-cover cover-green">🏰</div>
+        <article class="card" data-game-card data-name="tower defense simulator" data-alias="tds" data-genre="Tower Defense">
+          <div class="game-cover cover-green"><img src="images/tower-defense-simulator.png" alt="Tower Defense Simulator" onerror="this.replaceWith('🏰')"></div>
           <div class="card-body">
-            <span class="tag">Stratégie</span>
+            <span class="tag">Tower Defense</span>
             <h3>Tower Defense Simulator</h3>
             <div class="rating">★ 4,5 / 5</div>
-            <p class="muted">8 700 joueurs · Roblox · PC · Mobile · Console</p>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <button class="btn btn-outline btn-small" type="button" data-favorite="tower-defense-simulator">♡ Favori</button>
             </div>
           </div>
         </article>
 
+        <!-- Carte : Anime Adventures -->
+        <article class="card" data-game-card data-name="anime adventures" data-alias="aa" data-genre="Tower Defense">
+          <div class="game-cover cover-pink"><img src="images/aa.jpg" alt="Anime Adventures" onerror="this.replaceWith('⚔️')"></div>
+          <div class="card-body">
+            <span class="tag">Tower Defense</span>
+            <h3>Anime Adventures</h3>
+            <div class="rating">★ 4,7 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="anime-adventures">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte : Universal Tower Defense Z -->
+        <article class="card" data-game-card data-name="universal tower defense z" data-alias="utdz" data-genre="Tower Defense">
+          <div class="game-cover cover-cyan"><img src="images/utdz.jpg" alt="Universal Tower Defense Z" onerror="this.replaceWith('🛡️')"></div>
+          <div class="card-body">
+            <span class="tag">Tower Defense</span>
+            <h3>Universal Tower Defense Z</h3>
+            <div class="rating">★ 4,6 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="universal-tower-defense-z">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte : Anime Crusaders X -->
+        <article class="card" data-game-card data-name="anime crusaders x" data-alias="acx" data-genre="Tower Defense">
+          <div class="game-cover cover-orange"><img src="images/acx.jpg" alt="Anime Crusaders X" onerror="this.replaceWith('⚔️')"></div>
+          <div class="card-body">
+            <span class="tag">Tower Defense</span>
+            <h3>Anime Crusaders X</h3>
+            <div class="rating">★ 4,3 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="anime-crusaders-x">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
         <!-- Carte : Jailbreak -->
         <article class="card" data-game-card data-name="jailbreak" data-genre="Aventure">
-          <div class="game-cover cover-orange">🚓</div>
+          <div class="game-cover cover-orange"><img src="images/jailbreak.png" alt="Jailbreak" onerror="this.replaceWith('🚓')"></div>
           <div class="card-body">
             <span class="tag">Aventure</span>
             <h3>Jailbreak</h3>
             <div class="rating">★ 4,6 / 5</div>
-            <p class="muted">16 500 joueurs · Roblox · PC · Mobile · Console</p>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <button class="btn btn-outline btn-small" type="button" data-favorite="jailbreak">♡ Favori</button>
             </div>
@@ -205,57 +303,85 @@
         </article>
 
         <!-- Carte : Natural Disaster Survival -->
-        <article class="card" data-game-card data-name="natural disaster survival" data-genre="Aventure">
-          <div class="game-cover cover-cyan">🌪️</div>
+        <article class="card" data-game-card data-name="natural disaster survival" data-alias="nds" data-genre="Aventure">
+          <div class="game-cover cover-cyan"><img src="images/natural-disaster-survival.png" alt="Natural Disaster Survival" onerror="this.replaceWith('🌪️')"></div>
           <div class="card-body">
             <span class="tag">Aventure</span>
             <h3>Natural Disaster Survival</h3>
-            <div class="rating">★ 4,3 / 5</div>
-            <p class="muted">6 800 joueurs · Roblox · PC · Mobile · Console</p>
+            <div class="rating">★ 4,4 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <button class="btn btn-outline btn-small" type="button" data-favorite="natural-disaster-survival">♡ Favori</button>
             </div>
           </div>
         </article>
 
-        <!-- Carte : Drive World -->
-        <article class="card" data-game-card data-name="drive world" data-genre="Course">
-          <div class="game-cover cover-pink">🚗</div>
-          <div class="card-body">
-            <span class="tag">Course</span>
-            <h3>Drive World</h3>
-            <div class="rating">★ 4,4 / 5</div>
-            <p class="muted">5 900 joueurs · Roblox · PC · Mobile · Console</p>
-            <div class="card-actions">
-              <button class="btn btn-outline btn-small" type="button" data-favorite="drive-world">♡ Favori</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Carte : Football Fusion 2 -->
-        <article class="card" data-game-card data-name="football fusion 2" data-genre="Sport">
-          <div class="game-cover cover-green">⚽</div>
-          <div class="card-body">
-            <span class="tag">Sport</span>
-            <h3>Football Fusion 2</h3>
-            <div class="rating">★ 4,2 / 5</div>
-            <p class="muted">4 600 joueurs · Roblox · PC · Mobile · Console</p>
-            <div class="card-actions">
-              <button class="btn btn-outline btn-small" type="button" data-favorite="football-fusion-2">♡ Favori</button>
-            </div>
-          </div>
-        </article>
-
         <!-- Carte : Pet Simulator 99 -->
-        <article class="card" data-game-card data-name="pet simulator 99" data-genre="RPG">
-          <div class="game-cover">🐶</div>
+        <article class="card" data-game-card data-name="pet simulator 99" data-alias="ps99" data-genre="RPG">
+          <div class="game-cover"><img src="images/pet-simulator-99.png" alt="Pet Simulator 99" onerror="this.replaceWith('🐶')"></div>
           <div class="card-body">
             <span class="tag">RPG</span>
             <h3>Pet Simulator 99</h3>
-            <div class="rating">★ 4,7 / 5</div>
-            <p class="muted">22 300 joueurs · Roblox · PC · Mobile · Console</p>
+            <div class="rating">★ 4,1 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
             <div class="card-actions">
               <button class="btn btn-outline btn-small" type="button" data-favorite="pet-simulator-99">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte : Your Bizarre Adventure -->
+        <article class="card" data-game-card data-name="your bizarre adventure" data-alias="yba" data-genre="RPG">
+          <div class="game-cover cover-pink"><img src="images/yba.jpg" alt="Your Bizarre Adventure" onerror="this.replaceWith('🌟')"></div>
+          <div class="card-body">
+            <span class="tag">RPG</span>
+            <h3>Your Bizarre Adventure</h3>
+            <div class="rating">★ 4,8 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="your-bizarre-adventure">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte : Sakura Stand -->
+        <article class="card" data-game-card data-name="sakura stand" data-alias="ss" data-genre="RPG">
+          <div class="game-cover cover-pink"><img src="images/ss.jpg" alt="Sakura Stand" onerror="this.replaceWith('🌸')"></div>
+          <div class="card-body">
+            <span class="tag">RPG</span>
+            <h3>Sakura Stand</h3>
+            <div class="rating">★ 4,5 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="sakura-stand">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte : A Universal Time -->
+        <article class="card" data-game-card data-name="a universal time" data-alias="aut" data-genre="RPG">
+          <div class="game-cover cover-cyan"><img src="images/aut.jpg" alt="A Universal Time" onerror="this.replaceWith('⌛')"></div>
+          <div class="card-body">
+            <span class="tag">RPG</span>
+            <h3>A Universal Time</h3>
+            <div class="rating">★ 4,4 / 5</div>
+            <p class="muted">PC · Mobile · Console</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="a-universal-time">♡ Favori</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte : Deepwoken -->
+        <article class="card" data-game-card data-name="deepwoken" data-genre="RPG">
+          <div class="game-cover cover-cyan"><img src="images/deepwoken.jpg" alt="Deepwoken" onerror="this.replaceWith('🌊')"></div>
+          <div class="card-body">
+            <span class="tag">RPG</span>
+            <h3>Deepwoken</h3>
+            <div class="rating">★ 4,6 / 5</div>
+            <p class="muted">PC</p>
+            <div class="card-actions">
+              <button class="btn btn-outline btn-small" type="button" data-favorite="deepwoken">♡ Favori</button>
             </div>
           </div>
         </article>
