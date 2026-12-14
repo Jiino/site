@@ -28,6 +28,7 @@ Le fichier `js/main.js` ne gère que :
 - l'ajout / retrait des favoris via LocalStorage.
 
 Les pages, les cartes de jeux, le classement, le profil et les formulaires sont écrits directement en HTML. Les formulaires ne créent pas de vrai compte.
+Le profil affiche les favoris du catalogue et permet aussi d'ajouter ou de retirer des jeux manuellement ; ces choix sont enregistrés dans le LocalStorage du navigateur. Les jeux manuels reconnus dans le catalogue sont cliquables et renvoient vers leur page ou leur carte du catalogue.
 
 ## Limites et sécurité
 Ce site est une maquette Front-End. Il ne propose pas de vraie authentification et ne doit pas recevoir de vrais mots de passe ou informations personnelles. Les données LocalStorage sont modifiables depuis le navigateur. La validation HTML améliore l'expérience utilisateur mais ne remplace pas une validation serveur. Pour un hébergement public, activer HTTPS et définir une CSP adaptée.
