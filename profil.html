@@ -69,12 +69,13 @@
 
           <section class="panel">
             <h2>⭐ Mes jeux favoris</h2>
-            <ul>
-              <li>Adopt Me!</li>
-              <li>Blox Fruits</li>
-              <li>Doors</li>
-              <li>Brookhaven RP</li>
-            </ul>
+            <form id="favorite-form" class="favorite-form">
+              <label class="sr-only" for="favorite-game-name">Nom du jeu à ajouter</label>
+              <input class="field" id="favorite-game-name" type="text" maxlength="60" placeholder="Nom du jeu à ajouter..." required>
+              <button class="btn btn-primary btn-small" type="submit">Ajouter</button>
+            </form>
+            <p id="favorite-message" class="muted" aria-live="polite"></p>
+            <ul id="favorite-games" class="favorite-list" aria-live="polite"></ul>
           </section>
 
           <section class="panel" style="margin-top:18px">
