@@ -60,9 +60,11 @@ function toggleTheme() {
 
 function gameMatches(card, text, genre) {
   const nameOk = card.dataset.name.toLowerCase().includes(text);
+  const aliases = (card.dataset.alias || "").toLowerCase().split(",");
+  const aliasOk = aliases.some((alias) => alias.trim().startsWith(text));
   const genreOk = genre === "all" || card.dataset.genre === genre;
 
-  return nameOk && genreOk;
+  return (nameOk || aliasOk) && genreOk;
 }
 
 function filterGames() {
