@@ -6,7 +6,7 @@ Plateforme communautaire gaming de démonstration, réalisée en HTML, CSS et un
 - `index.html` : accueil et présentation
 - `catalogue.html` : catalogue avec recherche, filtre par genre et favoris
 - `classement.html` : classement fictif
-- `profil.html` : exemple de profil joueur
+- `profil.html` : profil joueur et gestion des favoris, y compris l'ajout manuel
 - `connexion.html` et `inscription.html` : maquettes de formulaires
 - `parametres.html` : thème clair/sombre et informations de confidentialité
 
@@ -25,7 +25,7 @@ Le fichier `js/main.js` ne gère que :
 - l'ouverture du menu mobile ;
 - le changement de thème ;
 - la recherche et le filtre du catalogue ;
-- l'ajout / retrait des favoris via LocalStorage.
+- l'ajout / retrait des favoris depuis les cartes et le profil via LocalStorage.
 
 Les pages, les cartes de jeux, le classement, le profil et les formulaires sont écrits directement en HTML. Les formulaires ne créent pas de vrai compte.
 
