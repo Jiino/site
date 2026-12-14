@@ -70,17 +70,23 @@
           <section class="panel">
             <h2>⭐ Mes jeux favoris</h2>
             <form id="favorite-form" class="favorite-form">
-              <label class="sr-only" for="favorite-game-name">Nom du jeu à ajouter</label>
-              <input class="field" id="favorite-game-name" type="text" maxlength="60" placeholder="Nom du jeu à ajouter..." required>
-              <button class="btn btn-primary btn-small" type="submit">Ajouter</button>
+              <label class="favorite-prompt" for="favorite-game-name">
+                <span>Tu ne trouves pas ton jeu ?</span>
+                <span>Rentre-le ici</span>
+              </label>
+              <div class="favorite-input-row">
+                <input class="field" id="favorite-game-name" type="text" maxlength="60" placeholder="Ex. Brookhaven RP" required>
+                <button class="btn btn-primary btn-small" type="submit">Ajouter</button>
+              </div>
             </form>
             <p id="favorite-message" class="muted" aria-live="polite"></p>
+            <p id="favorite-empty" class="muted">Aucun jeu favori pour le moment.</p>
             <ul id="favorite-games" class="favorite-list" aria-live="polite"></ul>
           </section>
 
           <section class="panel" style="margin-top:18px">
             <h2>Activité récente</h2>
-            <p class="muted" id="last-added-game" aria-live="polite"></p>
+            <p class="muted" id="last-favorite-game" aria-live="polite"></p>
             <p class="muted">Badge obtenu : Explorateur</p>
           </section>
         </div>
